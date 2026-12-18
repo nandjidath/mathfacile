@@ -27,12 +27,12 @@ Version v1.1
 Date:   Sun Feb 9 11:32:25 2020 +0100
 
     Version 1.1
-    deux fichiers .py
+    trois fichiers.py
 
 Version v1.2
 Date:   Wed Feb 9 11:44:36 2022 +0100
 
     Version 1.2
-    deux fichiers .py
+   trois fichiers.py
 
 1 commit depuis la derniere version
